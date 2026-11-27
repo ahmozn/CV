@@ -12,101 +12,106 @@
     "title": "Özet",
     "content": "ASP.NET Core ve Python ile çeşitli backend ağırlıklı projeler geliştirmiş Backend Developer Bilgisayar Mühendisliği mezunu. \nMarmara Üniversitesi'nde yüksek lisans eğitimine devam etmektedir. \nWeb uygulamaları, otomasyon sistemleri ve veritabanı tabanlı çözümler üzerinde deneyimlidir."
   },
-  "education":{
-    "title":"Eğitim",
-    "MS":{
+  "education": {
+    "title": "Eğitim",
+    "MS": {
       "year": "2026 – Devam",
       "content": "Marmara Üniversitesi Bilgisayar Mühendisliği (Yüksek Lisans)"
     },
-    "BS":{
+    "BS": {
       "year": "2021 – 2025",
       "content": "Sakarya Üniversitesi Bilgisayar Mühendisliği (Lisans)"
     },
-    "HS":{
+    "HS": {
       "year": "2017 – 2021",
       "content": "Rize TOBB Fen Lisesi"
     }
   },
-  "jobExperience":{
+  "jobExperience": {
     "title": "İş Deneyimi",
-    "avsa":{
+    "avsa": {
       "title": "Otel Operasyon ve Dijital Dönüşüm Uzmanı",
       "company": "AVŞA ADASI, BALIKESİR",
-      "year":"27.06.2026 – 07.09.2026",
-      "content": "Otel rezervasyon süreçlerini sanal ortama aktarıp otomatize ederek kullanım kolaylığı sağladı. Müşteri ilişkilerini iyileştirdi."
+      "year": "06/2026 – 09/2026",
+      "content": "Otel rezervasyon süreçlerini dijital platformlara (HotelRunner, Tatilbudur) aktararak otomatize etti ve misafir ilişkileri süreçlerini iyileştirdi."
     },
-    "sampa":{
+    "sampa": {
       "title": "BT Stajyeri",
       "company": "SAMPA OTOMOTİV",
-      "year":"07.07.2025 – 04.08.2025",
-      "content": "ASP.NET Core ve MSSQL kullanarak e-ticaret web uygulaması geliştirdi."
+      "year": "07/2025 – 08/2025",
+      "content": "ASP.NET Core ve MSSQL kullanarak uçtan uca bir e-ticaret web uygulaması tasarladı ve geliştirdi."
     },
-    "cbi":{
+    "ginitalent": {
+      "title": "Arama Kalitesi Değerlendiricisi (Yarı Zamanlı)",
+      "company": "GİNİ TALENT (YANDEX ARAMA DEĞERLENDİRME PROJESİ)",
+      "year": "10/2024 – 10/2025",
+      "content": "Türkçe arama sorguları için arama motoru sonuç sayfalarını (SERP) sorgu-sonuç alaka düzeyi (relevance), kullanıcı niyeti (user intent) ve sayfa kalitesi kriterlerine göre değerlendirdi."
+    },
+    "cbi": {
       "title": "IT Stajyeri",
-      "company":"ÇAYELİ BAKIR İŞLETMELERİ",
-      "year":"01.07.2024 – 29.07.2024",
-      "content": "Network altyapısında bakım, kurulum ve iyileştirme çalışmalarında görev aldı."
+      "company": "ÇAYELİ BAKIR İŞLETMELERİ",
+      "year": "07/2024",
+      "content": "Kurumsal ağ altyapısının bakım, kurulum ve iyileştirme çalışmalarında görev aldı."
     }
   },
-  "foreignLanguage":{
-    "title":"Yabancı Dil",
-    "english":{
-      "title":"INGILIZCE",
-      "level":"B2",
-      "certificate":"EF SET English Certificate 59/100 (B2 Upper Intermediate)"
+  "foreignLanguage": {
+    "title": "Yabancı Dil",
+    "english": {
+      "title": "INGILIZCE",
+      "level": "B2",
+      "certificate": "EF SET English Certificate 59/100 (B2 Upper Intermediate)"
     }
   },
-  "examsResults":{
-    "title":"Sınavlar ve Sonuçlar",
+  "examsResults": {
+    "title": "Sınavlar ve Sonuçlar",
     "ales": {
-      "title":"ALES",
-      "year":"2025/3",
-      "score":"77,34"
+      "title": "ALES",
+      "year": "2025/3",
+      "score": "77,34"
     },
     "yds": {
-      "title":"YDS",
-      "year":"2025/2",
-      "score":"70"
+      "title": "YDS",
+      "year": "2025/2",
+      "score": "70"
     }
   },
-  "technicalSkills":{
-    "title":"Teknik Beceriler",
-    "programmingLanguages":{
-      "title":"Programlama Dilleri",
-      "content":"C#,Python,Kotlin,Java"
+  "technicalSkills": {
+    "title": "Teknik Beceriler",
+    "programmingLanguages": {
+      "title": "Programlama Dilleri",
+      "content": "C#,Python,Kotlin,Java"
     },
-    "frameworks":{
-      "title":"Framework'ler",
-      "content":"ASP.Net Core,MVC,EF Core"
+    "frameworks": {
+      "title": "Framework'ler",
+      "content": "ASP.Net Core,MVC,EF Core"
     },
-    "database":{
-      "title":"Veritabanı",
-      "content":"MSSQL,PostgreSQL"
+    "database": {
+      "title": "Veritabanı",
+      "content": "MSSQL,PostgreSQL"
     },
-    "web":{
-      "title":"Web",
-      "content":"HTML,CSS,JavaScript"
+    "web": {
+      "title": "Web",
+      "content": "HTML,CSS,JavaScript"
     }
   },
-  "projects":{
+  "projects": {
     "title": "Projeler",
     "techs": "Kullanılan Teknolojiler",
-    "findthem":{
+    "findthem": {
       "title": "FindThem",
       "content": "Instagram'da geri takip etmeyen kişileri bulmaya yarayan web tabanlı çözüm.",
       "techs": "HTML, CSS, JavaScript"
     },
-    "sau_not":{
+    "sau_not": {
       "title": "SAU_NotumGirildiMi",
       "content": "Belirli periyotlar halinde OBS'ten veri çekerek sınav, ödev gibi puan girişlerini Telegram Bot API kullanarak kullanıcıya otomatik bildirim gönderir.",
       "techs": "Python, Telegram Bot API"
     },
-    "sau_yemek":{
+    "sau_yemek": {
       "title": "SAU_YemekteNeVar",
       "content": "Gündelik olarak o günkü menüyü API çağrısı yaparak çeker, Telegram Bot API kullanarak kullanıcıya otomatik bildirim gönderir.",
       "techs": "Python, Telegram Bot API"
     }
-    
   },
   "sitemap": {
     "summary": "Özet",
@@ -116,6 +121,6 @@
     "examsResults": "Sınavlar ve Sonuçlar",
     "technicalSkills": "Teknik Beceriler",
     "projects": "Projeler",
-    "downloadCV":"CV INDIR"
+    "downloadCV": "CV INDIR"
   }
 }

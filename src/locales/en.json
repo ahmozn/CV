@@ -12,96 +12,102 @@
     "title": "Summary",
     "content": "Computer Engineering graduate with hands-on experience in backend development using ASP.NET Core and Python. \nCurrently pursuing a master’s degree at Marmara University. \nSkilled in building web applications, automation systems, and database-driven solutions."
   },
-  "education":{
-    "title":"Education",
-    "MS":{
+  "education": {
+    "title": "Education",
+    "MS": {
       "year": "2026 – Current",
       "content": "Marmara University Computer Engineering (Master’s Degree)"
     },
-    "BS":{
+    "BS": {
       "year": "2021 – 2025",
       "content": "Sakarya University Computer Engineering (Bachelor’s Degree)"
     },
-    "HS":{
+    "HS": {
       "year": "2017 – 2021",
       "content": "Rize TOBB Science High School"
     }
   },
-  "jobExperience":{
+  "jobExperience": {
     "title": "Job Experience",
-    "avsa":{
+    "avsa": {
       "title": "Hospitality Operations & Digitalization Specialist",
-      "company": "AVŞA ISLAND, BALIKESIR",
-      "year":"27.06.2026 – 07.09.2026",
-      "content": "Automated and transitioned reservation processes to digital systems, significantly improving usability and guest relations."
+      "company": "AVSA ISLAND, BALIKESIR",
+      "year": "06/2026 – 09/2026",
+      "content": "Automated and transitioned reservation processes to digital platforms (HotelRunner, Tatilbudur), streamlining operations and improving guest relations."
     },
-    "sampa":{
+    "sampa": {
       "title": "IT Intern",
       "company": "SAMPA AUTOMOTIVE",
-      "year":"07.07.2025 – 04.08.2025",
-      "content": "Developed an e-commerce web application using ASP.NET Core and MSSQL."
+      "year": "07/2025 – 08/2025",
+      "content": "Designed and developed a full-stack e-commerce web application utilizing ASP.NET Core and MSSQL."
     },
-    "cbi":{
+    "ginitalent": {
+      "title": "Search Quality Rater (Part-time)",
+      "company": "GINI TALENT (YANDEX SEARCH EVALUATION PROJECT)",
+      "year": "10/2024 – 10/2025",
+      "content": "Evaluated search engine results (SERP) for query-document relevance, user intent alignment, and page quality across Turkish web queries."
+    },
+    "cbi": {
       "title": "IT Intern",
-      "company":"CAYELI BAKIR ISLETMELERI",
-      "year":"01.07.2024 – 29.07.2024",
-      "content": "Participated in maintenance, installation, and improvement activities of network infrastructure."
+      "company": "CAYELI BAKIR ISLETMELERI",
+      "year": "07/2024",
+      "content": "Assisted in the maintenance, configuration, and optimization of enterprise network infrastructure."
     }
   },
-  "foreignLanguage":{
-    "title":"Foreign Language",
-    "english":{
-      "title":"ENGLISH",
-      "level":"B2",
-      "certificate":"EF SET English Certificate 59/100 (B2 Upper Intermediate)"
+  "foreignLanguage": {
+    "title": "Foreign Language",
+    "english": {
+      "title": "ENGLISH",
+      "level": "B2",
+      "certificate": "EF SET English Certificate 59/100 (B2 Upper Intermediate)"
     }
   },
-  "examsResults":{
-    "title":"Exams and Results",
+  "examsResults": {
+    "title": "Exams and Results",
     "ales": {
-      "title":"ALES",
-      "year":"2025/3",
-      "score":"77,34"
+      "title": "ALES",
+      "year": "2025/3",
+      "score": "77,34"
     },
     "yds": {
-      "title":"YDS",
-      "year":"2025/2",
-      "score":"70"
+      "title": "YDS",
+      "year": "2025/2",
+      "score": "70"
     }
   },
-  "technicalSkills":{
-    "title":"Technical Skills",
-    "programmingLanguages":{
-      "title":"Programming Languages",
-      "content":"C#,Python,Kotlin,Java"
+  "technicalSkills": {
+    "title": "Technical Skills",
+    "programmingLanguages": {
+      "title": "Programming Languages",
+      "content": "C#,Python,Kotlin,Java"
     },
-    "frameworks":{
-      "title":"Frameworks",
-      "content":"ASP.Net Core,MVC,EF Core"
+    "frameworks": {
+      "title": "Frameworks",
+      "content": "ASP.Net Core,MVC,EF Core"
     },
-    "database":{
-      "title":"Databases",
-      "content":"MSSQL,PostgreSQL"
+    "database": {
+      "title": "Databases",
+      "content": "MSSQL,PostgreSQL"
     },
-    "web":{
-      "title":"Web",
-      "content":"HTML,CSS,JavaScript"
+    "web": {
+      "title": "Web",
+      "content": "HTML,CSS,JavaScript"
     }
   },
-  "projects":{
+  "projects": {
     "title": "Projects",
     "techs": "Technologies Used",
-    "findthem":{
+    "findthem": {
       "title": "FindThem",
       "content": "Web-based solution that identifies users who do not follow back on Instagram.",
       "techs": "HTML, CSS, JavaScript"
     },
-    "sau_not":{
+    "sau_not": {
       "title": "SAU_NotumGirildiMi",
       "content": "Periodically retrieves data from the university information system and sends automatic notifications to users via Telegram Bot API about exam and assignment grades.",
       "techs": "Python, Telegram Bot API"
     },
-    "sau_yemek":{
+    "sau_yemek": {
       "title": "SAU_YemekteNeVar",
       "content": "Fetches the daily menu via API calls and sends automatic notifications to users via Telegram Bot API.",
       "techs": "Python, Telegram Bot API"
@@ -115,6 +121,6 @@
     "examsResults": "Exams and Results",
     "technicalSkills": "Technical Skills",
     "projects": "Projects",
-    "downloadCV":"Download CV"
+    "downloadCV": "Download CV"
   }
 }
