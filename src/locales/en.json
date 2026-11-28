@@ -78,7 +78,7 @@
   "technicalSkills": {
     "title": "Technical Skills",
     "programmingLanguages": {
-      "title": "Programming Languages",
+      "title": "PROGRAMMING LANGUAGES",
       "content": "C#,Python,Kotlin,Java"
     },
     "frameworks": {
@@ -96,7 +96,7 @@
   },
   "projects": {
     "title": "Projects",
-    "techs": "Technologies Used",
+    "techs": "TECHNOLOGIES USED",
     "findthem": {
       "title": "FindThem",
       "content": "Web-based solution that identifies users who do not follow back on Instagram.",
